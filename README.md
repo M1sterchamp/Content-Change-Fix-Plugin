@@ -2,7 +2,7 @@
 
 **A lightweight fix for Euro Truck Simulator 2's false content change detection.**
 
-![Content Change Fix](assets/banner.png)
+<img src="assets/banner.png" alt="Content Change Fix" width="80%">
 
 <p align="center">
   <img src="https://img.shields.io/badge/TruckersMP-Approved-success?style=for-the-badge" alt="TruckersMP Approved">
