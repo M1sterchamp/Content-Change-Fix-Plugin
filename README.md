@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/TruckersMP-Approved-success?style=for-the-badge" alt="TruckersMP Approved">
   <img src="https://img.shields.io/badge/ETS2-Regularly%20Updated-blue?style=for-the-badge" alt="Regularly Updated">
   <img src="https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge" alt="Windows">
+  <img src="https://img.shields.io/github/downloads/M1sterchamp/Content-Change-Fix-Plugin/total.svg?style=for-the-badge&logo=github&label=Total%20Downloads&color=5266FF" alt="Total Downloads">
 </p>
 
 ---
